@@ -1,0 +1,14 @@
+# Film Critic Panel
+
+> Free, open source skill (MIT) for Claude Code and other AI agents. Five independent AI critics review a finished video, score it from 0 to 10, and return one fix list with timestamps. A new panel checks the next cut.
+
+- Needs: ffmpeg, ffprobe, Python 3.9+. No API key, no upload to a video service.
+- Critics: hook (first 3 seconds), viewer without sound, editor, picture, sound and truth.
+- Verdicts: SHIP (8 or more, nobody under 6, no blocker), ONE MORE CUT, START OVER.
+- Limits: the critics see still pictures and read measurements, they do not hear. Scores find faults, they do not predict views.
+
+## Links
+- [Skill](skills/film-critic-panel/SKILL.md)
+- [The five critics](skills/film-critic-panel/references/critics.md)
+- [Real scorecards](docs/scorecards.md)
+- [Website](https://filmcritic.oldhoj.com)

@@ -1,0 +1,10 @@
+{
+  "name": "film-critic-panel",
+  "version": "1.0.0",
+  "description": "Five independent AI film critics review your video, score it, and hand you one fix list with timestamps. Then a new panel checks the next cut.",
+  "author": { "name": "Ole Oldhoj", "url": "https://oldhoj.com" },
+  "homepage": "https://filmcritic.oldhoj.com",
+  "repository": "https://github.com/OleOldhoj/ai-film-critic-panel",
+  "license": "MIT",
+  "keywords": ["ai video review", "ai film critic", "video feedback", "video critique", "youtube shorts", "claude skill", "ffmpeg"]
+}

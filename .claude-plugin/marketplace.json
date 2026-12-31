@@ -1,0 +1,12 @@
+{
+  "name": "film-critic-panel",
+  "description": "AI video review by a panel of five film critics.",
+  "owner": { "name": "Ole Oldhoj", "url": "https://oldhoj.com" },
+  "plugins": [
+    {
+      "name": "film-critic-panel",
+      "source": "./",
+      "description": "Five independent AI film critics review your video, score it, and hand you one fix list with timestamps. Then a new panel checks the next cut."
+    }
+  ]
+}
