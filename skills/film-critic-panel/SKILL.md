@@ -7,7 +7,7 @@ description: Puts a finished video in front of a panel of five independent AI fi
 
 Five critics watch the film alone. None of them made it, none of them sees what the others wrote. A jury chair merges the verdicts into one short fix list. You fix, and a new panel checks the next cut.
 
-Needs `ffmpeg`, `ffprobe` and Python 3.9 or newer. No API key and no upload: the film stays on this computer, apart from the still pictures the critics look at.
+Needs `ffmpeg`, `ffprobe` and Python 3.9 or newer. No API key and no upload: the film stays on this computer, apart from the still pictures, measurements and captions the critics get.
 
 `S` below is the folder of this file.
 

@@ -2,7 +2,7 @@
 
 **Get honest feedback on your video before you publish it.** Film Critic Panel is a free, open source skill for Claude Code and other AI coding agents. Five independent AI film critics watch your film, give it a score, and hand you one fix list with timestamps. You fix it, and five new critics check the next cut.
 
-Works on YouTube Shorts, Reels, TikToks, ads, explainers, launch films and trailers. No API key. Your film is not uploaded to a video service: it stays on your computer, and only still pictures and measurements go to the AI agent you already use.
+Works on YouTube Shorts, Reels, TikToks, ads, explainers, launch films and trailers. No API key. Your film is not uploaded to a video service: it stays on your computer, and only still pictures, measurements and the captions go to the AI agent you already use.
 
 [Website and before/after films](https://filmcritic.oldhoj.com) | [Real scorecards](docs/scorecards.md) | [Install](#install)
 
